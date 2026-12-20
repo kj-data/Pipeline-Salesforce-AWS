@@ -25,9 +25,9 @@ Stage files from research / propose / make-plan go in `<topic>/working/` (resear
 **Active topics:** none. Last closed: `terraform-multientorno` (Done).
 **Known findings:** `findings.md` — 3 entries, last 2026-12-20. Open it only when the task touches a subject it covers.
 
-**Current state (2026-12-20):** Branch `infra/terraform-multientorno` (commit `e29651c`, not pushed). Terraform restructured into `bootstrap/` + `modules/` + `envs/dev` (deployed) + `envs/prod` (validate-only), with remote state in S3. Pipeline verified end to end on dev with images `v2`: Lambda raw → bucket raw → Lambda processed → bucket processed (85 Account records). EventBridge schedule is disabled.
+**Current state (2026-12-20):** Branch `infra/terraform-multientorno` pushed to origin, not yet merged into `main`. Terraform restructured into `bootstrap/` + `modules/` + `envs/dev` (deployed) + `envs/prod` (validate-only), with remote state in S3. Pipeline verified end to end on dev with images `v2`: Lambda raw → bucket raw → Lambda processed → bucket processed (85 Account records). EventBridge schedule is disabled.
 
-**Next up:** push the branch; open a topic for the opportunity-scoring / insights report layer (README Open decisions).
+**Next up:** open a pull request and merge `infra/terraform-multientorno` into `main`; open a topic for the opportunity-scoring / insights report layer (README Open decisions).
 **Known issues:** uncommitted owner changes on the working tree (`README.md` log, `pyproject.toml`, `uv.lock`, deleted `main.py`, skill files) are outside any topic.
 
 ## Conventions

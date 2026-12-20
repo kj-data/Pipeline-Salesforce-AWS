@@ -4,6 +4,9 @@ Newest first. One `##` heading per day with activity. Write outcomes, not implem
 
 ## 2026-12-20
 
+### docs — agent entry point
+- Branch `infra/terraform-multientorno` pushed to origin. Added root `CLAUDE.md` pointing agents to `docs/design/CONTEXT.md`.
+
 ### docs — design folder created
 - Retrofitted `docs/design/` (project-spec-standard): CONTEXT, README, CHANGELOG, findings, and topic `terraform-multientorno`. Research and plan moved from top-level `research/` and `plans/` into the topic archive.
 
