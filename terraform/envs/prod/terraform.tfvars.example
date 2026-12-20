@@ -1,0 +1,16 @@
+# ESQUELETO: este entorno no se despliega, solo se valida con
+#   terraform init -backend=false && terraform validate
+# Si algun dia se despliega, copia este archivo como terraform.tfvars y rellena tus valores.
+
+environment = "prod"
+
+# Etiqueta compartida de las imagenes raw y processed en ECR (v1, v2...)
+image_tag = "v1"
+
+# ARN del secreto de Salesforce de prod (uno propio, no el de dev)
+salesforce_secret_arn = "arn:aws:secretsmanager:us-east-2:123456789012:secret:prod/salesforce/oauth-AbCdEf"
+
+# Opcionales (tienen valor por defecto):
+# aws_region         = "us-east-2"
+# enable_schedule    = false
+# log_retention_days = 14
